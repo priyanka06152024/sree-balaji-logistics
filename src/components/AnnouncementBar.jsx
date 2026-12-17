@@ -1,0 +1,3 @@
+import { ArrowRight, Phone } from 'lucide-react';
+const items=['Freight forwarding & logistics solutions across air, sea and road','Gurugram • Bahadurgarh • Haryana','Your cargo, handled with care and commitment','Call us: +91 99531 48182'];
+export default function AnnouncementBar(){return <div className="overflow-hidden border-b border-white/5 bg-[#f36b21] text-[#160d08]"><div className="flex w-max animate-[ticker_34s_linear_infinite] items-center gap-10 py-2.5 text-[11px] font-bold tracking-wide">{[...items,...items,...items].map((x,i)=><span key={i} className="flex items-center gap-3"><span className="h-1.5 w-1.5 rounded-full bg-[#160d08]"/>{x}<ArrowRight size={12}/></span>)}</div><style>{'@keyframes ticker{to{transform:translateX(-33.333%)}}'}</style></div>}
